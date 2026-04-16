@@ -1,0 +1,23 @@
+{
+  "name": "app",
+  "version": "1.0.0",
+  "description": "## to build the project ```shell docker-compose build ``` when chnage on Dockerfile",
+  "main": "src/index.js",
+  "type": "module",
+  "scripts": {
+    "myApp": "node --watch ."
+  },
+  "keywords": [],
+  "author": "",
+  "license": "ISC",
+  "dependencies": {
+    "dotenv": "^17.3.1",
+    "express": "^5.2.1",
+    "joi": "^17.13.3",
+    "jsonwebtoken": "^9.0.3",
+    "mongoose": "^8.23.0"
+  },
+  "devDependencies": {
+    "@types/node": "^25.5.0"
+  }
+}
